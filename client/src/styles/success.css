@@ -1,0 +1,16 @@
+.success-container {
+  text-align: center;
+  padding: 50px;
+  font-family: Arial, sans-serif;
+}
+
+.success-container h1 {
+  font-size: 2rem;
+  color: #2ecc71;
+  margin-bottom: 20px;
+}
+
+.success-container p {
+  font-size: 1.2rem;
+  color: #555;
+}

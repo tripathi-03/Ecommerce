@@ -1,0 +1,13 @@
+import { Module } from '@nestjs/common';
+import { CategoriesService } from './categories.service';
+import { CategoriesController } from './categories.controller';
+import { SequelizeModule } from '@nestjs/sequelize';
+import { Category } from './entities/category.entity';
+
+@Module({
+  imports: [SequelizeModule.forFeature([Category])], // Use SequelizeModule instead of TypeOrmModule
+  controllers: [CategoriesController],
+  providers: [CategoriesService],
+  exports: [CategoriesService],
+})
+export class CategoriesModule {}

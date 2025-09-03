@@ -1,0 +1,28 @@
+.product-container {
+  text-align: center;
+  padding: 20px;
+}
+
+.product-image {
+  max-width: 300px;
+  height: auto;
+  margin: 20px 0;
+}
+
+.price {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.stock {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.in-stock {
+  color: green;
+}
+
+.out-of-stock {
+  color: red;
+}
